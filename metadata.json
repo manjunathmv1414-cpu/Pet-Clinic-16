@@ -1,0 +1,6 @@
+{
+  "name": "Oakwood Veterinary Hospital",
+  "description": "Modern compassionate veterinary medicine, diagnostics, surgery, dental care, and preventive pet healthcare at Oakwood Veterinary Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
